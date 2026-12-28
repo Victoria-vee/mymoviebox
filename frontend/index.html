@@ -38,8 +38,8 @@
                 <div class="search">
                    <p>Search and browse movies</p>
                    <div class="search-bar">
-                    <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
-                    <input type="text" placeholder="Films, Directors, Actors">
+                    <div class="search-icon"><button type="button" id="search-button"><i class="fa-solid fa-magnifying-glass"></i></button></div>
+                    <input type="text" id="search-input" placeholder="Films, Directors, Actors">
 
                     </div>
                     
@@ -72,7 +72,8 @@
                 </div> -->
             </div>
             <div class="content-img">
-             <img src="/frontend/assets/movienight.svg" alt="A movie night setting">   
+                <img class="blob" src="/frontend/assets/movieblob.svg" alt="">
+                <img class="movienight" src ="/frontend/assets/movienight.svg" alt="A movie night setting">   
             </div>
             
         </div>
@@ -82,8 +83,10 @@
             <h4>Trending Now</h4>
             <div class="next section-nav">
                 <div class="chevron">
-                    <i class="fa-solid fa-chevron-left"></i>
-                    <i class="fa-solid fa-chevron-right"></i>
+                    <button id="trendingprev" type="button"><i class="fa-solid fa-chevron-left" ></i></button>
+
+                    <button id="trendingnext" type="button"><i class="fa-solid fa-chevron-right" ></i></button>
+
                 </div>
                 <a href="" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
             </div>
@@ -98,13 +101,13 @@
             <h4>Released This Week</h4>
             <div class="next section-nav">
                 <div class="chevron">
-                    <i class="fa-solid fa-chevron-left"></i>
-                    <i class="fa-solid fa-chevron-right"></i>
+                    <button id="releasedprev" type="button"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="releasednext" type="button"><i class="fa-solid fa-chevron-right"></i></button>
                 </div>
                 <a href="" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
             </div>
         </div>
-        <div class="card-container">
+        <div class="card-container" id="released-movies">
             <div class="card">
             </div>
         </div>
@@ -141,5 +144,6 @@
             </div>
         </div>
     </footer>
+    <script src="scripts/script.js"></script>
 </body>
 </html>
